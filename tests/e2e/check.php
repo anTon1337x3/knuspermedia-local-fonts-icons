@@ -91,6 +91,6 @@ while ( $queue ) {
 $fonts = count( preg_grep( '~\.(woff2?|ttf)$~', array_keys( $seen ) ) );
 check( count( $seen ) . " files reachable ($fonts font files), no external URLs in CSS", $fonts > 10 );
 check( 'no JavaScript or SVG stored', ! preg_grep( '~^/wp-content/uploads/knuspermedia-local-fonts-icons/.*\.(js|svg)$~', array_keys( $seen ) ) );
-check( 'no third-party host names in local file paths', ! preg_grep( '~googleapis|gstatic|fontawesome\.com|cdnjs\.cloudflare|jsdelivr\.net|bootstrapcdn\.com|unpkg\.com~i', array_keys( $seen ) ) );
+check( 'no third-party host names in local file paths', ! preg_grep( '~googleapis|gstatic|fontawesome\.com|cdnjs\.cloudflare|jsdelivr\.net|bootstrapcdn|unpkg\.com~i', array_keys( $seen ) ) );
 
 exit( $failed ? 1 : 0 );

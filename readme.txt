@@ -4,7 +4,7 @@ Tags: google fonts, font awesome, gdpr, dsgvo, local fonts
 Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,6 +100,9 @@ No. Only fonts and icons are handled. Other Google services need consent from yo
 Append `?nowpdf` to the URL.
 
 == Changelog ==
+
+= 1.4.2 =
+* Font Awesome copies from BootstrapCDN are stored in font-awesome/bootstrap instead of font-awesome/bootstrapcdn, so the local path no longer contains the CDN's name. Existing copies are downloaded again once.
 
 = 1.4.1 =
 * Tested with WordPress 7.2 and PHP 8.6.
