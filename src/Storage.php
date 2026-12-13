@@ -19,7 +19,7 @@ class Storage {
 	/**
 	 * Bumped whenever path_for() changes, so copies stored under the old layout get replaced.
 	 */
-	const LAYOUT = 5;
+	const LAYOUT = 6;
 
 	// The host names below are what this plugin looks for in order to replace them with local copies; nothing is
 	// loaded from these hosts in the browser.
@@ -34,9 +34,9 @@ class Storage {
 		'fonts.gstatic.com'          => 'google-fonts/files',
 		'cdnjs.cloudflare.com'       => 'font-awesome/cdnjs',
 		'cdn.jsdelivr.net'           => 'font-awesome/jsdelivr',
-		'maxcdn.bootstrapcdn.com'    => 'font-awesome/bootstrapcdn',
-		'stackpath.bootstrapcdn.com' => 'font-awesome/bootstrapcdn',
-		'netdna.bootstrapcdn.com'    => 'font-awesome/bootstrapcdn',
+		'maxcdn.bootstrapcdn.com'    => 'font-awesome/bootstrap',
+		'stackpath.bootstrapcdn.com' => 'font-awesome/bootstrap',
+		'netdna.bootstrapcdn.com'    => 'font-awesome/bootstrap',
 	];
 
 	// phpcs:enable PluginCheck.CodeAnalysis.Offloading.OffloadedContent
